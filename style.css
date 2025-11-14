@@ -32,15 +32,10 @@ main {
 .dropdown {
   display: inline-block;
   position: relative;
-  background-color: hsl(220, 60%, 60%);
-  user-select: none;
   > * {
     color: #eee;
   }
-} /*
-.dropdown:hover .dropdown-content {
-  top: 100%;
-}*/
+}
 
 .dropdown-button {
   position: relative;
@@ -48,14 +43,21 @@ main {
   font-weight: 600;
   background-color: hsl(240, 50%, 50%);
   padding: 10px 15px;
-  box-shadow: 0 -34px white, 0 -68px white, 0 -80px white;
+  box-shadow: 10px -20px white, 10px -40px white, 10px -60px white,
+    10px -80px white, -10px -20px white, -10px -40px white, -10px -60px white,
+    -10px -80px white;
   cursor: pointer;
+  border-radius: 5px;
+  transition: border-radius 0.5s;
 }
 .dropdown-button:hover {
   background-color: hsl(240, 55%, 40%);
 }
 .dropdown-button:active {
   background-color: hsl(240, 50%, 50%);
+}
+.dropdown-button-visible {
+  border-radius: 5px 5px 0 0;
 }
 
 .dropdown-content {
@@ -64,7 +66,6 @@ main {
   transition: 0.3s;
   width: 100%;
 }
-
 .dropdown-content-visible {
   top: 100%;
   cursor: pointer;
@@ -74,6 +75,9 @@ main {
   background-color: hsl(220, 60%, 60%);
   text-align: center;
   padding: 10px 15px;
+}
+.dropdown-item:last-child {
+  border-radius: 0 0 5px 5px;
 }
 .dropdown-item:hover {
   background-color: hsl(240, 55%, 40%);
@@ -86,16 +90,10 @@ main {
 .dropdown-2 {
   display: inline-block;
   position: relative;
-  background-color: hsl(220, 60%, 60%);
-  user-select: none;
   > * {
     color: #eee;
   }
-} /*
-.dropdown-2:hover .dropdown-content-2 {
-  top: 100%;
-  opacity: 1;
-}*/
+}
 
 .dropdown-button-2 {
   position: relative;
@@ -104,12 +102,17 @@ main {
   background-color: hsl(240, 50%, 50%);
   padding: 10px 15px;
   cursor: pointer;
+  border-radius: 5px;
+  transition: border-radius 0.5s;
 }
 .dropdown-button-2:hover {
   background-color: hsl(240, 55%, 40%);
 }
 .dropdown-button-2:active {
   background-color: hsl(240, 50%, 50%);
+}
+.dropdown-button-visible-2 {
+  border-radius: 5px 5px 0 0;
 }
 
 .dropdown-content-2 {
@@ -129,6 +132,9 @@ main {
   background-color: hsl(220, 60%, 60%);
   text-align: center;
   padding: 10px 15px;
+}
+.dropdown-item-2:last-child {
+  border-radius: 0 0 5px 5px;
 }
 .dropdown-item-2:hover {
   background-color: hsl(240, 55%, 40%);
